@@ -1,0 +1,100 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family:'Times New Roman', Times, serif;
+}
+
+#game{
+position: relative;
+width: 300px;
+height: 500px;
+margin: auto;
+border: 1px solid black;
+top: 70px;
+background-image: linear-gradient(to bottom,#857cb9,#ffffff);
+overflow: hidden;
+}
+
+#player{
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  top: 400px;
+  left: 100px;
+  background-color: purple;
+}
+
+
+
+#block{
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  top: -100px;
+  left: 100px;
+  background-color: black;
+  animation: moveDown 2s linear infinite ;
+    /* animation-delay: 5,5s; */
+    border-radius: 50%;
+}
+
+@keyframes moveDown{
+  0%{
+    top: -100px;
+  }
+
+    100%{
+    top: 100%;
+  }
+}
+
+#score{
+  font-weight: bold;
+  font-size: large;
+  text-align: center;
+  padding-top: 10px;
+  z-index: 100;
+}
+
+
+#touch-controls {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    height: 10%;
+    z-index: 50;
+}
+
+#left-btn, #right-btn {
+    width: 20%;
+    background-color: rgba(0, 0, 0, 0.4); 
+    color: white;
+    font-size: 2vw; 
+    border: none;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent; 
+}
+
+
+
+
+
+@media screen and (max-width: 400px) {
+    #score {
+        font-size: 6vw;
+          font-weight: bold;
+    }
+}
+
+
+
+
+
+
+
+
+
+
